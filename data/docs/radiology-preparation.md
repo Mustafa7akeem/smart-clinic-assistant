@@ -1,0 +1,2 @@
+# التحضير للأشعة
+أشعة الموجات فوق الصوتية على البطن تحتاج صيام 6 ساعات. أشعة الصدر لا تحتاج تحضير خاص، ويجب إخبار الطبيب بوجود حمل قبل أي أشعة سينية. قسم الأشعة يعمل من 9 صباحا إلى 9 مساء. Abdominal ultrasound requires 6 hours fasting; inform the doctor about pregnancy before X-ray.
